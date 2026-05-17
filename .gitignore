@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated decks and raw favorite payloads
+tmp/
+output/
+dist/
+e621-wrapped/
+posts.json
+e621-wrapped.json
+media/
+
+# Local secrets
+.env
+*.env
+secrets.*
+*.cookies
+*.cookies.txt

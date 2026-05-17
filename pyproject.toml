@@ -1,0 +1,13 @@
+[project]
+name = "e621-wrapped"
+version = "0.1.0"
+description = "Generate a static Wrapped-style recap from e621 favorites."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+e621-wrapped = "e621_wrapped:main"
+
+[tool.ruff]
+line-length = 120
